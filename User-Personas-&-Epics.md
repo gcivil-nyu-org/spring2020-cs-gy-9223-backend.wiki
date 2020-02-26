@@ -1,5 +1,7 @@
 # 👥 User Personas
 
+![Context Diagram](https://i.imgur.com/jZUmYzq.png)
+
 ### Hardware daemon (OBU)
 The hardware daemon manages the sensor and other physical elements. It sends data to the onboard server, without any concern about how the data is used or stored. It is the source of truth.
 
