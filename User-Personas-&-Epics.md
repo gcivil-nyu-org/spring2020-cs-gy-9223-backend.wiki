@@ -9,7 +9,7 @@ This onboard interface shows the vehicle driver real-time status of sensors meas
 ### Website server (Cloud remote)
 Website server communicate with the cloud system to generate and serve the website.
 
-### Pit crew (Onsite laptop)
+### Pit crew UI (Onsite laptop)
 Pit crew interacts with the telemetry software on the computer. This software can monitor and control respective components onboard or in the cloud server. Pit crew manages the events, sensors, and data.
 
 ----
