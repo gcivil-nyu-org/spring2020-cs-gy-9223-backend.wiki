@@ -76,7 +76,7 @@ After investigation, we need to shift back to the first commit and fix the error
 ```
 The difference between reset hard or not:
 
-	If we use the '--hard', all commits after the target commit will be removed. You can use git log command to check the difference. While we may reset hard by mistake, then we can use git reflog to find the commit code we need.
+If we use the '--hard', all commits after the target commit will be removed. You can use git log command to check the difference. While we may reset hard by mistake, then we can use git reflog to find the commit code we need.
 
 ### Reapply commits on top of another base tip
 To be continued
